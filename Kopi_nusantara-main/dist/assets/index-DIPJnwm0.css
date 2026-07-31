@@ -1,0 +1,19 @@
+.auth-box button{
+    color:#fff;
+    cursor:pointer;
+    background:linear-gradient(90deg,#6a11cb,#2575fc);
+    border:none;
+    border-radius:5px;
+    width:100%;
+    padding:12px;
+    font-size:16px;
+}
+
+.auth-box button:hover{
+    background:linear-gradient(90deg,#5a0fb8,#1e5ed6);
+}
+
+.auth-box button:disabled{
+    cursor:not-allowed;
+    background:#ccc;
+}
